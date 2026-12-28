@@ -3,7 +3,7 @@
 
 package:
   name: r-biglasso
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5a30f6652311f98b5778dde732d885f8c19d2a548b2d81ba78394f510d624274
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
